@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Farad — Game Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigasi Utama 10 Halaman -->
+    <header class="navbar">
+      <div class="nav-inner">
+        <div class="brand-logo" onclick="openPage('beranda')">
+          <span class="brand-dot"></span>
+          FARAD
+        </div>
+        <nav class="nav-menu" id="navMenu">
+          <button class="nav-btn active" data-target="beranda">
+            1. Beranda
+          </button>
+          <button class="nav-btn" data-target="project">2. Project</button>
+          <button class="nav-btn" data-target="education">
+            3. Edu & Skills
+          </button>
+          <button class="nav-btn" data-target="about">4. About Me</button>
+          <button class="nav-btn" data-target="contact">5. Contact</button>
+          <button class="nav-btn" data-target="services">6. Services</button>
+          <button class="nav-btn" data-target="testimoni">7. Testimoni</button>
+          <button class="nav-btn" data-target="blog">8. Blog</button>
+          <button class="nav-btn" data-target="soon1">9. Coming Soon</button>
+          <button class="nav-btn" data-target="soon2">10. Coming Soon</button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- 1. BERANDA (Tanpa Foto Profil) -->
+      <section id="beranda" class="page-section active">
+        <div class="hero-box">
+          <div class="hero-tagline">
+            ✨ "Jangan pernah meragukan dirimu sendiri"
+          </div>
+          <h1 class="hero-title">Halo, aku <span>Farad</span>!</h1>
+          <p class="hero-bio">
+            Siswa kelas 12 jurusan <strong>Game Development</strong> di SMK
+            Telkom Malang dengan keahlian sebagai
+            <strong>Game Programmer</strong>. Aku suka membangun game, antarmuka
+            UI/UX yang rapi, dan konten kreatif.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" onclick="openPage('project')">
+              Lihat Project & Karyaku
+            </button>
+            <button class="btn btn-secondary" onclick="openPage('about')">
+              Kenali Lebih Lengkap
+            </button>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">Highlight Karya Pilihan</h3>
+        <div class="grid-3">
+          <div class="card">
+            <span class="badge badge-done">Selesai</span>
+            <h3 class="card-title">The Code Air Roblox 2024</h3>
+            <p class="card-text">
+              Game Roblox obby bertema lingkungan untuk lomba The Code Air 2024.
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge badge-done">Selesai</span>
+            <h3 class="card-title">Global Game Jam 2026</h3>
+            <p class="card-text">
+              Game hacker lokal multiplayer yang dibuat dalam waktu 48 jam
+              dengan tema event "Topeng".
+            </p>
+          </div>
+          <div class="card">
+            <span class="badge badge-done">Selesai</span>
+            <h3 class="card-title">Podcast Editor</h3>
+            <p class="card-text">
+              Proyek tugas sekolah P5 sebagai editor video podcast.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. PROJECT -->
+      <section id="project" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Quest & Karya</span>
+          <h2 class="section-title">Daftar Project</h2>
+          <p class="section-subtitle">
+            Kumpulan proyek yang sudah selesai, sedang dikerjakan, maupun
+            rencana mendatang.
+          </p>
+        </div>
+
+        <div class="filter-bar" id="projectFilterBar">
+          <button
+            class="filter-btn active"
+            onclick="filterProjects('all', this)"
+          >
+            Semua
+          </button>
+          <button class="filter-btn" onclick="filterProjects('selesai', this)">
+            Selesai
+          </button>
+          <button
+            class="filter-btn"
+            onclick="filterProjects('dikerjakan', this)"
+          >
+            Dikerjakan
+          </button>
+          <button class="filter-btn" onclick="filterProjects('soon', this)">
+            Coming Soon
+          </button>
+        </div>
+
+        <div class="grid-3" id="projectGrid">
+          <!-- Project 1 -->
+          <div class="card project-item" data-status="selesai">
+            <div class="thumb-box">
+              <img src="asset/tca-2024.png" alt="The Code Air Roblox 2024" />
+            </div>
+            <span class="badge badge-done">Selesai</span>
+            <h3 class="card-title">The Code Air Roblox 2024</h3>
+            <p class="card-text">
+              Lomba pembuatan game Roblox dengan tema lingkungan. Game berupa
+              Roblox Obby edukatif terkait lingkungan.
+            </p>
+            <p class="meta-text">
+              <strong>Deadline:</strong> 2 Bulan (Sep – Nov 2024)
+            </p>
+            <a
+              href="https://drive.google.com/file/d/1-S3Wonj_EFnxSiso5nAl7IZLtisfwYSs/view?usp=sharing"
+              class="btn btn-primary btn-full"
+              target="_blank"
+              >Coba Sekarang</a
+            >
+          </div>
+
+          <!-- Project 2 -->
+          <div class="card project-item" data-status="selesai">
+            <div class="thumb-box">
+              <img src="asset/ggj-2026.png" alt="Global Game Jam 2026" />
+            </div>
+            <span class="badge badge-done">Selesai</span>
+            <h3 class="card-title">Global Game Jam 2026</h3>
+            <p class="card-text">
+              Event tahunan Global Game Jam 48 jam. Bersama tim membuat game
+              hacker dengan tema event yaitu "Topeng".
+            </p>
+            <p class="meta-text">
+              <strong>Deadline:</strong> 48 Jam (Akhir Jan – Awal Feb 2026)
+            </p>
+            <a
+              href="https://jeanmeme.itch.io/your-identity"
+              class="btn btn-primary btn-full"
+              target="_blank"
+              >Coba Sekarang</a
+            >
+          </div>
+
+          <!-- Project 3 -->
+          <div class="card project-item" data-status="selesai">
+            <div class="thumb-box">
+              <img src="asset/podcast-2026.png" alt="Podcast P5 2026" />
+            </div>
+            <span class="badge badge-done">Selesai</span>
+            <h3 class="card-title">Podcast Editor</h3>
+            <p class="card-text">
+              Proyek tugas sekolah P5 di mana aku bertugas sebagai editor video
+              podcast dari awal hingga siap tayang.
+            </p>
+            <p class="meta-text"><strong>Deadline:</strong> 1 Minggu</p>
+            <a
+              href="https://youtu.be/0Rurrd7GEhg"
+              class="btn btn-primary btn-full"
+              target="_blank"
+              >Coba Sekarang</a
+            >
+          </div>
+
+          <!-- TEMPLATE PROJECT BARU (Copy blok di bawah ini jika ingin menambah project)
+          <div class="card project-item" data-status="dikerjakan">
+            <div class="thumb-box">
+              <img src="asset/nama-gambar.png" alt="Nama Project" />
+            </div>
+            <span class="badge badge-progress">Dikerjakan</span>
+            <h3 class="card-title">[Nama Project Baru]</h3>
+            <p class="card-text">[Penjelasan singkat tentang projectmu.]</p>
+            <p class="meta-text"><strong>Deadline:</strong> [Target Selesai]</p>
+            <a href="#" class="btn btn-primary btn-full" target="_blank">Coba Sekarang</a>
+          </div>
+          -->
+        </div>
+      </section>
+
+      <!-- 3. EDUCATION & SKILLS -->
+      <section id="education" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Statistik & Edukasi</span>
+          <h2 class="section-title">Education & Skills</h2>
+          <p class="section-subtitle">
+            Kemampuan utama, tools, serta ruang berbagi materi edukasi.
+          </p>
+        </div>
+
+        <div class="grid-2 mb-lg">
+          <div class="card">
+            <h3>Daftar Skill</h3>
+            <div class="chip-wrap">
+              <span class="chip">UI/UX Design</span>
+              <span class="chip">C#</span>
+              <span class="chip">Streamer</span>
+              <span class="chip">Komunikatif</span>
+              <span class="chip">Public Speaking</span>
+              <span class="chip">Game Programmer</span>
+              <span class="chip">Game Design</span>
+              <span class="chip">Project Manager</span>
+              <span class="chip">Game Director</span>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Tools yang Biasa Digunakan</h3>
+            <div class="chip-wrap">
+              <span class="chip">Figma</span>
+              <span class="chip">CapCut</span>
+              <span class="chip">Filmora</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">GitHub</span>
+              <span class="chip">Unity Engine</span>
+              <span class="chip">Unreal Engine</span>
+              <span class="chip">Construct</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Materi Edukasi -->
+        <div class="card mb-lg">
+          <h3 class="mb-sm">Materi Edukasi</h3>
+          <div class="grid-2">
+            <div class="card edu-card">
+              <h4>Prinsip Penyemangatku dalam Membuat Karya</h4>
+              <p class="edu-text">
+                Ternyata untuk mempublikasikan sebuah karya dan bisa digunakan
+                oleh semua orang cukup mudah ya tanpa biaya sama sekali.
+                Semenjak aku mengenal web/app Vercel App ini aku menjadi lebih
+                semangat untuk membuat karya baik itu berupa aplikasi ataupun
+                website.
+              </p>
+              <p class="edu-text">
+                Menghasilkan karya tidak harus yang paling sempurna dan
+                kompleks. Dulu aku berpikir bahwa untuk mempublikasikan sebuah
+                karya itu harus sempurna, padahal karya yang biasa saja kalau
+                selalu di-update maka akan menjadi lebih baik.
+              </p>
+              <p class="edu-text">
+                Dari sini kita bisa belajar bahwa jangan pernah malu, jangan
+                pernah merasa kalah, jangan pernah menyerah, jangan pernah takut
+                dalam mempublikasikan karyamu. Karya yang biasa saja belum tentu
+                kalah dengan karya yang lebih premium, bisa saja ketika kamu
+                mempublikasikan karyamu yang menurutmu biasa saja bisa membawa
+                kamu menjadi dikenal banyak orang, diajak kolaborasi, relasi,
+                dan digunakan banyak orang.
+              </p>
+            </div>
+
+            <div class="card edu-card">
+              <h4>COMING SOON</h4>
+              <p class="edu-text">COMING SOON</p>
+            </div>
+
+            <!-- TEMPLATE EDUKASI BARU (Copy blok di bawah ini)
+            <div class="card edu-card">
+              <h4>[Judul Materi Edukasi]</h4>
+              <p class="edu-text">[Isi penjelasan materi edukasi di sini.]</p>
+            </div>
+            -->
+          </div>
+        </div>
+
+        <!-- Kotak Saran & Kritik -->
+        <div class="card">
+          <h3>Kirim Saran & Kritik</h3>
+          <p class="section-subtitle mb-sm">
+            Punya masukan atau ide untuk karya maupun edukasi yang ingin
+            kubahas? Kirim di sini!
+          </p>
+          <form action="https://formspree.io/f/moewbbkz" method="POST">
+            <div class="form-group">
+              <label class="form-label">Nama / Anonim</label>
+              <input
+                type="text"
+                name="nama"
+                class="form-input"
+                placeholder="Tulis namamu..."
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label class="form-label">Saran atau Kritik</label>
+              <textarea
+                name="pesan"
+                class="form-textarea"
+                rows="3"
+                placeholder="Tulis pesanmu di sini..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Masukan</button>
+          </form>
+        </div>
+      </section>
+
+      <!-- 4. ABOUT ME -->
+      <section id="about" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Profil Lengkap</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+
+        <div class="card profile-layout">
+          <div>
+            <div class="avatar-box">
+              <img src="asset/foto-profil.jpeg" alt="FARAD" />
+            </div>
+          </div>
+          <div>
+            <h3 class="profile-name">Faris Abiyyu Adjani (Farad)</h3>
+            <p class="profile-role">Game Development • Game Programmer</p>
+            <p class="profile-desc">
+              Aku merupakan seorang siswa SMK Telkom Malang kelas 12 dengan
+              jurusan Game Development dengan keahlian Game Programmer. Aku
+              sangat berminat di bidang dunia teknologi dan karya kreatif serta
+              sangat suka bermain game, khususnya game AAA berstory.
+            </p>
+
+            <h4 class="timeline-heading">Riwayat Pendidikan</h4>
+            <div class="timeline-item">
+              <strong>SMK Telkom Malang</strong> — Game Development (2024 –
+              2027)
+            </div>
+            <div class="timeline-item">
+              <strong>SMP AL-MADANI</strong> (2021 – 2024)
+            </div>
+            <div class="timeline-item">
+              <strong>SD AL-MADANI</strong> (2015 – 2021)
+            </div>
+            <div class="timeline-item"><strong>TK Pembina</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. CONTACT -->
+      <section id="contact" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Terhubung</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Hubungi aku melalui media sosial di bawah ini atau kirim pesan
+            langsung.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Kanal Kontak</h3>
+            <div class="contact-list">
+              <a
+                class="btn btn-secondary"
+                href="mailto:farisabiyyuadjani@gmail.com"
+                >📧 Email: farisabiyyuadjani@gmail.com</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://discord.gg/YnqfqXzNjA"
+                target="_blank"
+                >🎮 Discord Server</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://youtube.com"
+                target="_blank"
+                >▶️ YouTube: Faris Error 404</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://www.linkedin.com/in/faris-abiyyu-adjani-582a0036b"
+                target="_blank"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"
+                  />
+                </svg>
+                LinkedIn: Faris Abiyyu Adjani
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="https://tiktok.com/@farzenix"
+                target="_blank"
+                >🎵 TikTok: @farzenix</a
+              >
+              <a
+                class="btn btn-secondary"
+                href="https://instagram.com/farzenix"
+                target="_blank"
+                >📸 Instagram: @farzenix</a
+              >
+              <!-- GANTI 628XXXXXXXXXX DENGAN NOMOR WHATSAPPMU -->
+              <a
+                class="btn btn-primary"
+                href="https://wa.me/628XXXXXXXXXX"
+                target="_blank"
+                >💬 WhatsApp: Kosong</a
+              >
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Kirim Pesan Langsung</h3>
+            <form action="https://formspree.io/f/xaejkkld" method="POST" class="mt-sm">
+              <div class="form-group">
+                <label class="form-label">Nama</label>
+                <input
+                  type="text"
+                  name="nama"
+                  class="form-input"
+                  placeholder="Nama lengkapmu"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  class="form-input"
+                  placeholder="email@contoh.com"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label class="form-label">Pesan</label>
+                <textarea
+                  name="pesan"
+                  class="form-textarea"
+                  rows="4"
+                  placeholder="Tulis pesan atau ajakan kolaborasi..."
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. SERVICES -->
+      <section id="services" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Kolaborasi & Jasa</span>
+          <h2 class="section-title">Services</h2>
+          <p class="section-subtitle">
+            Terbuka untuk kerja sama proyek kreatif dan teknologi.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card service-card">
+            <h3>UI/UX Design</h3>
+            <p class="card-text">
+              Pembuatan desain antarmuka (UI/UX) untuk aplikasi maupun website
+              dengan tampilan modern dan nyaman digunakan.
+            </p>
+            <p class="price-text">Harga: -</p>
+            <button
+              class="btn btn-primary btn-full"
+              onclick="openPage('contact')"
+            >
+              Pesan Jasa
+            </button>
+          </div>
+          <div class="card service-card">
+            <h3>Pembuatan Game</h3>
+            <p class="card-text">
+              Pengembangan game 2D/3D, mekanik gameplay, hingga prototyping
+              menggunakan Unity, Unreal, atau Roblox.
+            </p>
+            <p class="price-text">Harga: -</p>
+            <button
+              class="btn btn-primary btn-full"
+              onclick="openPage('contact')"
+            >
+              Pesan Jasa
+            </button>
+          </div>
+          <div class="card service-card">
+            <h3>Edit Video</h3>
+            <p class="card-text">
+              Editing video podcast, konten YouTube, TikTok, maupun video
+              kreatif lainnya dengan CapCut/Filmora.
+            </p>
+            <p class="price-text">Harga: -</p>
+            <button
+              class="btn btn-primary btn-full"
+              onclick="openPage('contact')"
+            >
+              Pesan Jasa
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. TESTIMONI (Template Chat) -->
+      <section id="testimoni" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Respon & Ulasan</span>
+          <h2 class="section-title">Testimoni</h2>
+          <p class="section-subtitle">
+            Testimonial dari para pelanggan terkait kerja sama dan pelayanan.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <!-- TEMPLATE TESTIMONI (Hapus tanda komentar <!-- dan -->
+          untuk mengaktifkan) -->
+          <!--
+          <div class="chat-bubble">
+            <strong>[Nama Pengirim 1]</strong> • <span class="chat-role">[Proyek/Peran]</span>
+            <p class="chat-text">"[Tulis isi testimoni atau respon chat terkait karyamu di sini.]"</p>
+          </div>
+          -->
+        </div>
+      </section>
+
+      <!-- 8. BLOG / ARTIKEL (1 Topik = 1 Kartu, Semua Part di Dalam 1 Modal) -->
+      <section id="blog" class="page-section">
+        <div class="section-header">
+          <span class="section-tag">Catatan & Cerita</span>
+          <h2 class="section-title">Blog / Artikel</h2>
+          <p class="section-subtitle">
+            Pilih topik untuk membaca seluruh rangkaian cerita (Part 1, Part 2,
+            dan seterusnya) dalam satu tampilan yang rapi.
+          </p>
+        </div>
+
+        <!-- Tombol Filter Kategori Blog -->
+        <div class="filter-bar" id="blogFilterBar">
+          <button class="filter-btn active" onclick="filterBlog('all', this)">
+            Semua
+          </button>
+          <button class="filter-btn" onclick="filterBlog('money-dream', this)">
+            Money Dream App
+          </button>
+          <button class="filter-btn" onclick="filterBlog('video-editor', this)">
+            Video Editor
+          </button>
+        </div>
+
+        <div class="grid-2" id="blogGrid">
+          <!-- ==========================================
+               TOPIK 1: MONEY DREAM APP (1 KESATUAN)
+               ========================================== -->
+          <article class="card blog-item" data-category="money-dream">
+            <div class="thumb-box">
+              <img src="asset/moneydream-1.png" alt="Money Dream App" />
+            </div>
+            <div>
+              <span class="badge badge-done">Money Dream App • 2 Part</span>
+              <h3 class="card-title">Pembuatan Aplikasi Money Dream</h3>
+              <p class="blog-excerpt">
+                Rangkaian cerita pembuatan aplikasi Money Dream dari awal hingga
+                update fitur terbaru, lengkap dalam satu tempat.
+              </p>
+            </div>
+            <button
+              class="btn btn-primary btn-full blog-read-btn"
+              onclick="openBlogModal('artikel-md')"
+            >
+              Selengkapnya
+            </button>
+
+            <!-- ISI LENGKAP SEMUA PART (Digabung dengan Pembatas Rapi) -->
+            <div id="artikel-md" class="hidden-article">
+              <span class="badge badge-done mb-xs">Money Dream App</span>
+              <h2 class="modal-article-title">
+                Pembuatan Aplikasi Money Dream
+              </h2>
+
+              <!-- PART 1 -->
+              <div class="article-part">
+                <div class="part-divider">
+                  <span class="part-pill">PART 1</span>
+                  <span class="part-subtitle">Konsep Awal & Fitur Utama</span>
+                </div>
+                <img
+                  src="asset/moneydream-1.png"
+                  alt="Money Dream Part 1"
+                  class="modal-article-img"
+                />
+                <div class="blog-modal-body">
+                  <p>
+                    Akhir tahun menyempatkan waktu di liburan yang cukup panjang
+                    ini dengan membuat 1 karya bernama
+                    <strong>"Money Dream"</strong>. Aplikasi ini berfungsi untuk
+                    membantu pengguna mencatat keuangan mulai dari
+                    <strong
+                      >investasi, pemasukan/pengeluaran, tabungan, dan
+                      trading</strong
+                    >.
+                  </p>
+                  <p>
+                    Selain itu, aplikasi ini juga membantu pengguna dalam
+                    mencatat username dan password email serta aplikasi. Fitur
+                    ini sangat berguna bagi pengguna yang memiliki banyak akun
+                    Gmail dan aplikasi. Fitur tersebut sudah tersedia kategori
+                    yaitu
+                    <strong
+                      >Gmail, aplikasi, akun sekolah, akun bank, Outlook, social
+                      media, e-commerce, dan lainnya</strong
+                    >.
+                  </p>
+                  <p>
+                    Masih ada 1 fitur lagi yang sangat spesial di dalam aplikasi
+                    <strong>Money Dream</strong> tersebut yaitu
+                    <strong>MDGPT (Money Dream GPT)</strong>. Fitur ini
+                    merupakan chat AI yang akan membantu pengguna terkait
+                    keuangan sesuai pertanyaan pengguna, mulai dari rekomendasi
+                    usaha, trip/jalan-jalan, belanja bulanan, dan mengelola
+                    keuangan lainnya.
+                  </p>
+                  <p>
+                    Fitur terakhir yaitu fitur <strong>profil</strong>. Fitur
+                    ini seperti aplikasi pada umumnya yang berisi
+                    <strong
+                      >nama lengkap, pekerjaan, gaji, impian, usia, asal
+                      provinsi, dan asal kota</strong
+                    >. Tenang saja, fitur profil ini hanya bisa dilihat oleh
+                    pengguna sendiri dan tidak tersimpan di database—hanya
+                    sebagai pelengkap dan tidak memerlukan verifikasi apa pun.
+                  </p>
+                </div>
+              </div>
+
+              <!-- PART 2 (TEMPLATE SIAP ISI) -->
+              <div class="article-part">
+                <div class="part-divider">
+                  <span class="part-pill">PART 2</span>
+                  <span class="part-subtitle"
+                    >Update V 0.3 Penambahan Fitur Simpan Data</span
+                  >
+                </div>
+                <!-- Hapus komentar di bawah jika sudah ada gambar Part 2 -->
+                <img
+                  src="asset/moneydream-2.png"
+                  alt="Money Dream Part 2"
+                  class="modal-article-img"
+                />
+                <div class="blog-modal-body">
+                  <p>
+                    Halo semuanya di sini aku mau membagikan update terbaru
+                    untuk aplikasi <strong>Money Dream</strong> yang sedang ku
+                    kembangkan. Pada kali ini aku menambahkan 1 update yaitu
+                    simpan data yang berada di halaman profil. Pada halaman
+                    profil pengguna bisa menyimpan data dengan cara klik tombol
+                    <strong>Download Data</strong> nantinya file download akan
+                    otomatis terdownload di google chrome.
+                  </p>
+                  <p>
+                    Fitur ini berfungsi untuk pengguna yang sering kali
+                    menggonta-ganti perangkat. Jika ingin memasukkan hasil data
+                    yang di download tinggal klik tombol
+                    <strong>Import</strong> nantinya kalian akan memasukkan file
+                    yang telah di download sebelumnya dan otomatis data akan di
+                    sinkronasikan di perangkat baru.
+                  </p>
+                  <p>
+                    Tentu saja pada fitur ini sangat merepotkan bagi pengguna
+                    karena harus download dan import setiap mau berpindah
+                    perangkat. Aku sebelumnya juga sudah mencoba menggunakan
+                    cara lain yaitu menggunakan akun gmail/google, tapi terdapat
+                    batasan untuk yang gratis sedangkan supaya bisa seperti
+                    aplikasi pada umumnya memerlukan database/server dan itu
+                    memerlukan biaya. Jadi untuk sementara aku menggunakan cara
+                    tersebut
+                  </p>
+                  <p>
+                    Bagi teman-teman yang mau ngasih saran atau rekomendasi
+                    langsung aja klik halaman <strong>Edu & Skills</strong> lalu
+                    masukkan kritik dan sarannya. Terimakasih Semua🤗🤗
+                  </p>
+                </div>
+              </div>
+
+              <!-- TEMPLATE PART 3 & SETERUSNYA (Tinggal copy-paste blok di bawah ini ke atas penutup </div> milik artikel-md) -->
+              <!--
+              <div class="article-part">
+                <div class="part-divider">
+                  <span class="part-pill">PART 3</span>
+                  <span class="part-subtitle">[Judul Singkat Part 3]</span>
+                </div>
+                <img src="asset/nama-foto-part3.png" alt="Part 3" class="modal-article-img" />
+                <div class="blog-modal-body">
+                  <p>[Tulis isi lengkap Part 3 di sini.]</p>
+                </div>
+              </div>
+              -->
+            </div>
+          </article>
+
+          <!-- ==========================================
+               TOPIK 2: VIDEO EDITOR (1 KESATUAN)
+               ========================================== -->
+          <article class="card blog-item" data-category="video-editor">
+            <div class="thumb-box thumb-placeholder">
+              [Tempat Foto Video Editor]
+            </div>
+            <div>
+              <span class="badge badge-progress">Video Editor • 1 Part</span>
+              <h3 class="card-title">COMING SOON</h3>
+              <p class="blog-excerpt">COMING SOON</p>
+            </div>
+            <button
+              class="btn btn-primary btn-full blog-read-btn"
+              onclick="openBlogModal('artikel-ve')"
+            >
+              Selengkapnya
+            </button>
+
+            <div id="artikel-ve" class="hidden-article">
+              <span class="badge badge-progress mb-xs">Video Editor</span>
+              <h2 class="modal-article-title">[Judul Artikel Video Editor]</h2>
+
+              <div class="article-part">
+                <div class="part-divider">
+                  <span class="part-pill">PART 1</span>
+                  <span class="part-subtitle">[Judul Singkat Part 1]</span>
+                </div>
+                <div class="blog-modal-body">
+                  <p>
+                    [Tulis paragraf 1 isi lengkap artikel Video Editor di sini.]
+                  </p>
+                  <p>
+                    [Tulis paragraf 2 isi lengkap artikel Video Editor di sini.]
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 9. COMING SOON -->
+      <section id="soon1" class="page-section">
+        <div class="locked-panel">
+          <div class="lock-icon">🔒</div>
+          <h2>Halaman #9 — Coming Soon</h2>
+          <p class="section-subtitle">
+            Fitur atau konten baru sedang disiapkan. Nantikan pembaruan
+            berikutnya!
+          </p>
+        </div>
+      </section>
+
+      <!-- 10. COMING SOON -->
+      <section id="soon2" class="page-section">
+        <div class="locked-panel">
+          <div class="lock-icon">🚀</div>
+          <h2>Halaman #10 — Coming Soon</h2>
+          <p class="section-subtitle">
+            Slot khusus untuk proyek atau ide baru di masa mendatang.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Popup Modal Baca Artikel Lengkap -->
+    <div
+      class="blog-modal"
+      id="blogModal"
+      onclick="if (event.target === this) closeBlogModal();"
+    >
+      <div class="blog-modal-content">
+        <button class="blog-modal-close" onclick="closeBlogModal()">
+          ✕ Tutup
+        </button>
+        <div id="blogModalInner"></div>
+      </div>
+    </div>
+
+    <footer>
+      © 2026 <strong>Farad</strong> (Faris Abiyyu Adjani) • Dibuat dengan
+      semangat Game Development
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
